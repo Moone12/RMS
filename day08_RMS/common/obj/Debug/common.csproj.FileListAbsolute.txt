@@ -1,0 +1,6 @@
+D:\C#0701\workspace\day08_RMS\common\bin\Debug\common.dll
+D:\C#0701\workspace\day08_RMS\common\bin\Debug\common.pdb
+D:\C#0701\workspace\day08_RMS\common\obj\Debug\common.csproj.AssemblyReference.cache
+D:\C#0701\workspace\day08_RMS\common\obj\Debug\common.csproj.CoreCompileInputs.cache
+D:\C#0701\workspace\day08_RMS\common\obj\Debug\common.dll
+D:\C#0701\workspace\day08_RMS\common\obj\Debug\common.pdb

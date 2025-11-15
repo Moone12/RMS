@@ -1,0 +1,11 @@
+D:\C#0701\workspace\day08_RMS\Dal\bin\Debug\Dal.dll
+D:\C#0701\workspace\day08_RMS\Dal\bin\Debug\Dal.pdb
+D:\C#0701\workspace\day08_RMS\Dal\bin\Debug\System.Data.SQLite.dll
+D:\C#0701\workspace\day08_RMS\Dal\bin\Debug\System.Data.SQLite.xml
+D:\C#0701\workspace\day08_RMS\Dal\obj\Debug\Dal.csproj.AssemblyReference.cache
+D:\C#0701\workspace\day08_RMS\Dal\obj\Debug\Dal.csproj.CoreCompileInputs.cache
+D:\C#0701\workspace\day08_RMS\Dal\obj\Debug\Dal.csproj.Up2Date
+D:\C#0701\workspace\day08_RMS\Dal\obj\Debug\Dal.dll
+D:\C#0701\workspace\day08_RMS\Dal\obj\Debug\Dal.pdb
+D:\C#0701\workspace\day08_RMS\Dal\bin\Debug\Model.dll
+D:\C#0701\workspace\day08_RMS\Dal\bin\Debug\Model.pdb

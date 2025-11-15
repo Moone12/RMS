@@ -1,0 +1,349 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|solutionrelative:dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\ui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\dal\\sqlitehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|solutionrelative:dal\\sqlitehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\bll\\userinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|solutionrelative:bll\\userinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\dal\\userinfodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|solutionrelative:dal\\userinfodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\dal\\memberinfodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|solutionrelative:dal\\memberinfodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\bll\\orderinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|solutionrelative:bll\\orderinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\dal\\deskinfodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FB31C44-935F-4F34-AC8E-9F68FFF66AEC}|Dal\\DAL.csproj|solutionrelative:dal\\deskinfodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\bll\\productinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|solutionrelative:bll\\productinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\bll\\deskinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D0E678-8A3D-45C6-A9C1-A849ED8E8AE4}|BLL\\BLL.csproj|solutionrelative:bll\\deskinfobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|d:\\c#\\sqlserver\u6570\u636E\u5E93\\day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_rms\\ui\\orderaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\orderaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\cateringmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\cateringmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\orderaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\orderaddform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\cateringmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\cateringmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\productinfomainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\productinfomainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\orderaddproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\orderaddproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\orderpayform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\orderpayform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\orderaddproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\orderaddproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\ui\\orderpayform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B296443B-26AF-4504-903C-C3C06F71F878}|UI\\UI.csproj|solutionrelative:ui\\orderpayform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 758,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d375ef0d-9946-4920-bae8-e432ebc42c55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\packages.config",
+              "RelativeDocumentMoniker": "Dal\\packages.config",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\packages.config*",
+              "RelativeToolTip": "Dal\\packages.config*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-08T08:30:54.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\App.config",
+              "RelativeDocumentMoniker": "UI\\App.config",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\App.config",
+              "RelativeToolTip": "UI\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-08T08:30:44.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserInfoBLL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\UserInfoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\UserInfoBLL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\UserInfoBLL.cs",
+              "RelativeToolTip": "BLL\\UserInfoBLL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:27:47.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserInfoDAL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\UserInfoDAL.cs",
+              "RelativeDocumentMoniker": "Dal\\UserInfoDAL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\UserInfoDAL.cs",
+              "RelativeToolTip": "Dal\\UserInfoDAL.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:15:50.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeskInfoDAL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\DeskInfoDAL.cs",
+              "RelativeDocumentMoniker": "Dal\\DeskInfoDAL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\DeskInfoDAL.cs",
+              "RelativeToolTip": "Dal\\DeskInfoDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:10:47.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductInfoBLL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\ProductInfoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\ProductInfoBLL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\ProductInfoBLL.cs",
+              "RelativeToolTip": "BLL\\ProductInfoBLL.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:10:31.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeskInfoBLL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\DeskInfoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\DeskInfoBLL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\DeskInfoBLL.cs",
+              "RelativeToolTip": "BLL\\DeskInfoBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:08:58.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SQLiteHelper.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\SQLiteHelper.cs",
+              "RelativeDocumentMoniker": "Dal\\SQLiteHelper.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\SQLiteHelper.cs",
+              "RelativeToolTip": "Dal\\SQLiteHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T04:37:24.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MemberInfoDAL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\MemberInfoDAL.cs",
+              "RelativeDocumentMoniker": "Dal\\MemberInfoDAL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\Dal\\MemberInfoDAL.cs",
+              "RelativeToolTip": "Dal\\MemberInfoDAL.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAlwHwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:15:50.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderPayForm.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderPayForm.cs",
+              "RelativeDocumentMoniker": "UI\\OrderPayForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderPayForm.cs",
+              "RelativeToolTip": "UI\\OrderPayForm.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAlwGoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:02:11.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CateringMainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\CateringMainForm.cs",
+              "RelativeDocumentMoniker": "UI\\CateringMainForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\CateringMainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "UI\\CateringMainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:42:50.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductInfoMainForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\ProductInfoMainForm.cs",
+              "RelativeDocumentMoniker": "UI\\ProductInfoMainForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\ProductInfoMainForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "UI\\ProductInfoMainForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:42:47.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderPayForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderPayForm.cs",
+              "RelativeDocumentMoniker": "UI\\OrderPayForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderPayForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "UI\\OrderPayForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:42:44.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderAddProductForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddProductForm.cs",
+              "RelativeDocumentMoniker": "UI\\OrderAddProductForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddProductForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "UI\\OrderAddProductForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:42:40.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CateringMainForm.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\CateringMainForm.cs",
+              "RelativeDocumentMoniker": "UI\\CateringMainForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\CateringMainForm.cs",
+              "RelativeToolTip": "UI\\CateringMainForm.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAlwMsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T11:24:39.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderAddProductForm.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddProductForm.cs",
+              "RelativeDocumentMoniker": "UI\\OrderAddProductForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddProductForm.cs",
+              "RelativeToolTip": "UI\\OrderAddProductForm.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAADwv5AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T10:49:45.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderInfoBLL.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\OrderInfoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\OrderInfoBLL.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\BLL\\OrderInfoBLL.cs",
+              "RelativeToolTip": "BLL\\OrderInfoBLL.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAlwIsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:11:40.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderAddForm.cs",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddForm.cs",
+              "RelativeDocumentMoniker": "UI\\OrderAddForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddForm.cs",
+              "RelativeToolTip": "UI\\OrderAddForm.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwDcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T08:41:06.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderAddForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddForm.cs",
+              "RelativeDocumentMoniker": "UI\\OrderAddForm.cs",
+              "ToolTip": "D:\\c#\\sqlserver\u6570\u636E\u5E93\\Day11_\u9879\u76EE\uFF1A\u7B2C\u4E94\u5929\\\u6E90\u7801\\day08_RMS\\UI\\OrderAddForm.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "UI\\OrderAddForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T08:41:01.384Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 70,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
